@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lewisvilleminisplits.com/sitemap.xml
+
+# Block access to development files
+Disallow: /css/
+Disallow: /js/
+Disallow: /*.log$
+Disallow: /*.txt$
+Disallow: /temp/
+Disallow: /cache/
+
+# Allow access to important files
+Allow: /css/styles.css
+Allow: /js/main.js
+
+# Crawl delay (optional)
+Crawl-delay: 1
